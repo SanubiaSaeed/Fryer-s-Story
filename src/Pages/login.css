@@ -1,0 +1,38 @@
+*{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+  /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif */
+  }
+ .main {
+    height: 100vh;
+  }
+.banner1 {
+    background-image: url("./image2.jfif");
+    background-size: cover;
+    background-position: center;
+}
+.background02 {
+    background-color:rgb(253, 218, 153);
+}
+.banner2 {
+    background-image: url("./image3.jpg");
+    background-size: cover;
+    background-position: center;
+}
+  .input-box {
+    border-radius: 10px ;
+    
+  }
+  .btn {
+    border-radius: 90px ;
+    background-color: rgb(241, 162, 15);
+    box-shadow: 2px 2px brown;
+  }
+.inputicon .bi{
+  position:absolute;
+  min-width: 40px;
+}
+
+#Form{
+  background-color:rgb(253, 218, 153);
+    color: black;
+}

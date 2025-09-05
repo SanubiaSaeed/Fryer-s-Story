@@ -1,0 +1,69 @@
+.CartSection {
+    /* position: fixed; */
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%; 
+    background-color: white;
+  }
+  
+  @media (min-width: 1024px) {
+    .CartSection {
+      width: 20vw; 
+    }
+  }
+  
+  .cross {
+    border: 1px solid #000000;
+    font-weight: bold;
+    padding: 0.25rem;
+    font-size: 1.50rem;
+    transition: all 0.3s ease;
+    border-radius: 0.375rem;
+    position: relative;
+    z-index: 50; 
+  }
+  
+  .cross:hover {
+    color: #F87171;
+    border-color: #F87171;
+    cursor: pointer;
+  }
+  
+  .MyOrder {
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+  
+  @media (min-width: 1024px) {
+    .Checkout {
+      width: 18vw;
+    }
+  }
+  
+  .shopping {
+   
+    bottom: 1rem;
+    right: 1rem;
+    
+    background-color: white;
+    /* border-radius: 50%; */
+    font-size: 2.8rem;
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+    cursor: pointer;
+   
+  }
+
+  .bounce{
+    animation: bounce 0.5s ease-in-out;
+  }
+
+  @keyframes bounce {
+    0%, 100%{
+      transform: translateY(0);
+    }
+    50%{
+      transform: translateY(-10px);
+    }
+  }
+  

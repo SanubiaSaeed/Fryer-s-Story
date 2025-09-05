@@ -1,0 +1,35 @@
+.background { position: relative;
+    height: 600px;
+    background-image: url(background.jpg) ;
+    background-attachment: fixed;
+    background-attachment: fixed;
+    background-size: cover;
+    z-index: -1;
+    margin-bottom: 90px;
+   }
+   .content { display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    color: white;
+    padding-top: 50px;
+   
+   }
+   @media (min-width: 992px) {
+    .content h1 {
+        font-size: 2rem;
+    }
+   }
+   .content h1{  font-family:Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 5rem;
+    font-weight: 500;
+    padding: 0;
+    margin: 0;
+   }
+   .order {
+    color: white;
+   display: flex;
+   text-align: center;
+   margin-top: 310px;
+   }

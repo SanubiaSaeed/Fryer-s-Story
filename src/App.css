@@ -1,0 +1,96 @@
+#root {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  width: 100%;
+ color: black;
+}
+
+.btn {
+  background-color: rgb(241, 162, 15);
+  box-shadow: 2px 2px brown;
+}
+ 
+/* #contactus {
+  text-align: center;
+  background-color:rgb(253, 218, 153);
+  padding-top: 90px;
+
+}
+.form {
+  margin-left: 250px;
+  margin-right: 200px;
+ }
+ .sendMSG {
+  text-align: center;
+  margin-bottom: 100px;
+  margin-top: 30px;
+ } */
+
+/* .background { position: relative;
+  height: 600px;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-image: url(../public/background.jpg) ;
+  z-index: -1;
+ }
+ .content { display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 10;
+  color: white;
+  padding-top: 50px;
+ 
+ }
+ @media (min-width: 992px) {
+  .content h1 {
+      font-size: 2rem;
+  }
+ }
+ .content h1{  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+  font-size: 5rem;
+  font-weight: 500;
+  padding: 0;
+  margin: 0;
+ }
+ .order {
+  color: white;
+ display: flex;
+ text-align: center;
+ margin-top: 310px;
+ } */
+/* .logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
